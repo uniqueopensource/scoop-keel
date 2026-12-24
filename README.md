@@ -1,2 +1,18 @@
-# scoop-keel
-Official UniqueOSS Scoop bucket for Keel.
+# Keel for Scoop
+
+Official UniqueOSS bucket for [Keel](https://github.com/uniqueopensource/Keel) on Windows.
+
+```powershell
+# Add the Versions bucket if it is not already configured.
+scoop bucket add versions
+scoop bucket add keel https://github.com/uniqueopensource/scoop-keel
+scoop install keel/keel
+keel --help
+```
+
+Requires an existing supported Scoop installation and the Versions bucket. Scoop installs Node.js 24; Keel requires Node.js 24.24 or newer in the 24.x line. Native installation, CLI checks, local metadata drift detection and uninstall were tested on Windows x64 and ARM64. Do not change your execution policy solely for Keel.
+
+- [Release and checksums](https://github.com/uniqueopensource/Keel/releases/tag/v0.1.0)
+- [Windows qualification](https://github.com/uniqueopensource/Keel/actions/runs/51513310130)
+
+Keel provides bounded, local metadata inspection; this release is a pre-release, not an audited production system. Apache-2.0.
