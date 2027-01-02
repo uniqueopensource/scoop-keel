@@ -1,6 +1,15 @@
-# Keel for Scoop
+<div align="center">
 
-<img src="https://raw.githubusercontent.com/uniqueopensource/Keel/68284005531f112a9b2dedffa42fe09479dd474f/assets/keel-logo.svg" alt="Keel logo" width="112" height="112" />
+<h1><img src="https://raw.githubusercontent.com/uniqueopensource/Keel/main/assets/keel-logo.svg" width="34" alt=""> Keel for Scoop</h1>
+
+**Install Keel on Windows with Scoop.**
+
+[Website](https://uniqueoss.com) · [Issues](https://github.com/uniqueopensource/scoop-keel/issues)
+
+[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/scoop-keel?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/scoop-keel/stargazers)
+[![License](https://img.shields.io/badge/license-Apache%202.0-2EA44F)](LICENSE)
+
+</div>
 
 Official UniqueOSS bucket for [Keel](https://github.com/uniqueopensource/Keel) on Windows.
 
