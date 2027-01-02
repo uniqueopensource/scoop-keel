@@ -29,8 +29,9 @@ Requires an existing supported Scoop installation and the Versions bucket. Scoop
 Keel provides bounded, local metadata inspection; this release is a pre-release, not an audited production system. Apache-2.0.
 
 <!-- CONTRIBUTORS:START -->
-<h2>Contributors <a href="https://github.com/uniqueopensource/scoop-keel/graphs/contributors"><img src="https://raw.githubusercontent.com/uniqueopensource/scoop-keel/main/.github/contributors/count.svg" alt="1" height="20" align="top"/></a></h2>
+<h2>Contributors <a href="https://github.com/uniqueopensource/scoop-keel/graphs/contributors"><img src="https://raw.githubusercontent.com/uniqueopensource/scoop-keel/main/.github/contributors/count.svg" alt="2" height="20" align="top"/></a></h2>
 <p>
   <a href="https://github.com/KPhanindraReddy" title="KPhanindraReddy"><img src="https://raw.githubusercontent.com/uniqueopensource/scoop-keel/main/.github/contributors/kphanindrareddy.svg" width="40" height="40" alt="KPhanindraReddy"/></a>
+  <a href="https://github.com/claude" title="claude"><img src="https://raw.githubusercontent.com/uniqueopensource/scoop-keel/main/.github/contributors/claude.svg" width="40" height="40" alt="claude"/></a>
 </p>
 <!-- CONTRIBUTORS:END -->
