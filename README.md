@@ -6,7 +6,6 @@
 
 [Website](https://uniqueoss.com) · [Issues](https://github.com/uniqueopensource/scoop-keel/issues)
 
-[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/scoop-keel?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/scoop-keel/stargazers)
 [![License](https://img.shields.io/badge/license-Apache%202.0-2EA44F)](LICENSE)
 
 </div>
